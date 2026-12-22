@@ -1,0 +1,607 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ForceField name="openforcefield-2.3.0" version="0.0.1">
+  <FFMetaData electrostatics14Scale="0.833333" nonBonded14Scale="0.5" combiningRule="lorentz">
+    <Units energy="kcal/mol" mass="amu" charge="elementary_charge" distance="angstrom" />
+  </FFMetaData>
+  <AtomTypes expression="(n/(n-m)) * (n/m)**(m/(n-m)) * epsilon * ((sigma/r)**n - (sigma/r)**m)">
+    <ParametersUnitDef parameter="epsilon" unit="kcal/mol" />
+    <ParametersUnitDef parameter="sigma" unit="angstrom" />
+    <ParametersUnitDef parameter="n" unit="dimensionless" />
+    <ParametersUnitDef parameter="m" unit="dimensionless" />
+    <AtomType name="C_methane" atomclass="C" element="C" charge="-0.108660" mass="12.01078" definition="[C;X4](H)(H)(H)H" description="sp3 carbon bonded to 4 hydrogen" doi="openforcefield-2.3.0" overrides="">
+      <Parameters>
+        <Parameter name="epsilon" value="0.120570" />
+        <Parameter name="sigma" value="3.387971" />
+        <Parameter name="n" value="12" />
+        <Parameter name="m" value="6" />
+      </Parameters>
+    </AtomType>
+    <AtomType name="C_terminal" atomclass="C" element="C" charge="-0.100638" mass="12.01078" definition="[C;X4](C)(H)(H)H" description="terminal (CH3) carbon" doi="openforcefield-2.3.0" overrides="">
+      <Parameters>
+        <Parameter name="epsilon" value="0.120570" />
+        <Parameter name="sigma" value="3.387971" />
+        <Parameter name="n" value="12" />
+        <Parameter name="m" value="6" />
+      </Parameters>
+    </AtomType>
+    <AtomType name="C_internal" atomclass="C" element="C" charge="-0.080792" mass="12.01078" definition="[C;X4](C)(C)(H)H" description="medial (CH2) carbon" doi="openforcefield-2.3.0" overrides="">
+      <Parameters>
+        <Parameter name="epsilon" value="0.120570" />
+        <Parameter name="sigma" value="3.387971" />
+        <Parameter name="n" value="12" />
+        <Parameter name="m" value="6" />
+      </Parameters>
+    </AtomType>
+    <AtomType name="C_cross" atomclass="C" element="C" charge="-0.044547" mass="12.01078" definition="[C;X4](C)(C)(C)H" description="isopropyl carbon (C3CH)" doi="openforcefield-2.3.0" overrides="">
+      <Parameters>
+        <Parameter name="epsilon" value="0.120570" />
+        <Parameter name="sigma" value="3.387971" />
+        <Parameter name="n" value="12" />
+        <Parameter name="m" value="6" />
+      </Parameters>
+    </AtomType>
+    <AtomType name="C_doublecross" atomclass="C" element="C" charge="0.000000" mass="12.01078" definition="[C;X4](C)(C)(C)C" description="neopentane carbon (CC4)" doi="openforcefield-2.3.0" overrides="">
+      <Parameters>
+        <Parameter name="epsilon" value="0.120570" />
+        <Parameter name="sigma" value="3.387971" />
+        <Parameter name="n" value="12" />
+        <Parameter name="m" value="6" />
+      </Parameters>
+    </AtomType>
+    <AtomType name="H_methane" atomclass="H" element="H" charge="0.027165" mass="1.007947" definition="H[C;X4](H)(H)H" description="H bonded to terminal (CH4) carbon" doi="openforcefield-2.3.0" overrides="">
+      <Parameters>
+        <Parameter name="epsilon" value="0.013366" />
+        <Parameter name="sigma" value="2.663934" />
+        <Parameter name="n" value="12" />
+        <Parameter name="m" value="6" />
+      </Parameters>
+    </AtomType>
+    <AtomType name="H_terminal" atomclass="H" element="H" charge="0.033546" mass="1.007947" definition="H[C;X4](H)(H)C" description="H bonded to terminal (CH3) carbon" doi="openforcefield-2.3.0" overrides="">
+      <Parameters>
+        <Parameter name="epsilon" value="0.013366" />
+        <Parameter name="sigma" value="2.663934" />
+        <Parameter name="n" value="12" />
+        <Parameter name="m" value="6" />
+      </Parameters>
+    </AtomType>
+    <AtomType name="H_middle" atomclass="H" element="H" charge="0.040396" mass="1.007947" definition="H[C;X4](H)(C)C" description="H bonded to internal (CH2) carbon" doi="openforcefield-2.3.0" overrides="">
+      <Parameters>
+        <Parameter name="epsilon" value="0.013366" />
+        <Parameter name="sigma" value="2.663934" />
+        <Parameter name="n" value="12" />
+        <Parameter name="m" value="6" />
+      </Parameters>
+    </AtomType>
+    <AtomType name="H_cross" atomclass="H" element="H" charge="0.044547" mass="1.007947" definition="H[C;X4](C)(C)C" description="H bonded to isopropyl (CH) carbon" doi="openforcefield-2.3.0" overrides="">
+      <Parameters>
+        <Parameter name="epsilon" value="0.013366" />
+        <Parameter name="sigma" value="2.663934" />
+        <Parameter name="n" value="12" />
+        <Parameter name="m" value="6" />
+      </Parameters>
+    </AtomType>
+    <AtomType name="C_methanol" atomclass="CO" element="C" charge="0.112750" mass="12.01078" definition="[C;X4]([O;X2]H)(H)(H)H" description="methanol carbon (CH3OH)" doi="openforcefield-2.3.0" overrides="">
+      <Parameters>
+        <Parameter name="epsilon" value="0.120570" />
+        <Parameter name="sigma" value="3.387971" />
+        <Parameter name="n" value="12" />
+        <Parameter name="m" value="6" />
+      </Parameters>
+    </AtomType>
+    <AtomType name="C_alc_CH2" atomclass="CO" element="C" charge="0.152108" mass="12.01078" definition="[C;X4]([O;X2]H)(C)(H)H" description="primary alcohol carbon (C-CH2-OH)" doi="openforcefield-2.3.0" overrides="">
+      <Parameters>
+        <Parameter name="epsilon" value="0.120570" />
+        <Parameter name="sigma" value="3.387971" />
+        <Parameter name="n" value="12" />
+        <Parameter name="m" value="6" />
+      </Parameters>
+    </AtomType>
+    <AtomType name="C_alc_CH" atomclass="CO" element="C" charge="0.167803" mass="12.01078" definition="[C;X4]([O;X2]H)(C)(C)H" description="secondary alcohol carbon (C2-CH-OH)" doi="openforcefield-2.3.0" overrides="">
+      <Parameters>
+        <Parameter name="epsilon" value="0.120570" />
+        <Parameter name="sigma" value="3.387971" />
+        <Parameter name="n" value="12" />
+        <Parameter name="m" value="6" />
+      </Parameters>
+    </AtomType>
+    <AtomType name="C_alc_C" atomclass="CO" element="C" charge="0.198400" mass="12.01078" definition="[C;X4]([O;X2]H)(C)(C)C" description="tertiary alcohol carbon (C3-C-OH)" doi="openforcefield-2.3.0" overrides="">
+      <Parameters>
+        <Parameter name="epsilon" value="0.120570" />
+        <Parameter name="sigma" value="3.387971" />
+        <Parameter name="n" value="12" />
+        <Parameter name="m" value="6" />
+      </Parameters>
+    </AtomType>
+    <AtomType name="H_methanol" atomclass="HCO" element="H" charge="0.028550" mass="1.007947" definition="H[C;X4]([O;X2]H)(H)H" description="H on methanol carbon" doi="openforcefield-2.3.0" overrides="">
+      <Parameters>
+        <Parameter name="epsilon" value="0.018920" />
+        <Parameter name="sigma" value="2.558604" />
+        <Parameter name="n" value="12" />
+        <Parameter name="m" value="6" />
+      </Parameters>
+    </AtomType>
+    <AtomType name="H_alc_CH2" atomclass="HCO" element="H" charge="0.023146" mass="1.007947" definition="H[C;X4]([O;X2]H)(H)C" description="H on primary alcohol carbon" doi="openforcefield-2.3.0" overrides="">
+      <Parameters>
+        <Parameter name="epsilon" value="0.018920" />
+        <Parameter name="sigma" value="2.558604" />
+        <Parameter name="n" value="12" />
+        <Parameter name="m" value="6" />
+      </Parameters>
+    </AtomType>
+    <AtomType name="H_alc_CH" atomclass="HCO" element="H" charge="0.030597" mass="1.007947" definition="H[C;X4]([O;X2]H)(C)C" description="H on secondary alcohol carbon" doi="openforcefield-2.3.0" overrides="">
+      <Parameters>
+        <Parameter name="epsilon" value="0.018920" />
+        <Parameter name="sigma" value="2.558604" />
+        <Parameter name="n" value="12" />
+        <Parameter name="m" value="6" />
+      </Parameters>
+    </AtomType>
+    <AtomType name="O_alc" atomclass="OH" element="O" charge="-0.595896" mass="15.99943" definition="[O;X2](H)[C;X4]" description="hydroxyl oxygen" doi="openforcefield-2.3.0" overrides="">
+      <Parameters>
+        <Parameter name="epsilon" value="0.135361" />
+        <Parameter name="sigma" value="3.023721" />
+        <Parameter name="n" value="12" />
+        <Parameter name="m" value="6" />
+      </Parameters>
+    </AtomType>
+    <AtomType name="H_hydroxyl" atomclass="HO" element="H" charge="0.397496" mass="1.007947" definition="H[O;X2][C;X4]" description="hydroxyl hydrogen" doi="openforcefield-2.3.0" overrides="">
+      <Parameters>
+        <Parameter name="epsilon" value="0.000012" />
+        <Parameter name="sigma" value="0.533096" />
+        <Parameter name="n" value="12" />
+        <Parameter name="m" value="6" />
+      </Parameters>
+    </AtomType>
+  </AtomTypes>
+  <BondTypes expression="k/2 * (r-r_eq)**2">
+    <ParametersUnitDef parameter="r_eq" unit="angstrom" />
+    <ParametersUnitDef parameter="k" unit="kcal/mol/angstrom**2" />
+    <!-- Heavy-atom bonds are matched by atom TYPE (type1/type2): GMSO tries classes first, so no
+         class-based C-C, C-CO or CO-OH entry may remain. r_eq = <r> from Sage 2.3.0 OpenMM runs
+         (X-H constrained), 298.15 K: per-pair mean over gas-phase molecules plus a liquid-gas offset
+         (alkyl C-C: -0.00189 A from hexane; C-C at the OH carbon: -0.00249 A and C-O: +0.00150 A from TBA).
+         Sage r0: C-C 1.525970, C-O 1.422598. See validation/bond_lengths_gas/. -->
+    <BondType name="BondType_Harmonic_C_terminal_C_terminal" type1="C_terminal" type2="C_terminal">  <!-- CH3-CH3 (alkane table) -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.529176"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_terminal_C_internal" type1="C_terminal" type2="C_internal">  <!-- CH3-CH2 (alkane table) -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.535977"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_internal_C_internal" type1="C_internal" type2="C_internal">  <!-- CH2-CH2 (alkane table) -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.543129"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_terminal_C_cross" type1="C_terminal" type2="C_cross">  <!-- CH3-CH (alkane table) -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.543358"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_internal_C_cross" type1="C_internal" type2="C_cross">  <!-- CH2-CH (alkane table) -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.557471"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_cross_C_cross" type1="C_cross" type2="C_cross">  <!-- CH-CH (alkane table) -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.564488"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_terminal_C_doublecross" type1="C_terminal" type2="C_doublecross">  <!-- CH3-C (alkane table) -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.550585"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_internal_C_doublecross" type1="C_internal" type2="C_doublecross">  <!-- CH2-C (alkane table) -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.566465"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_cross_C_doublecross" type1="C_cross" type2="C_doublecross">  <!-- CH-C (alkane table) -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.581080"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_doublecross_C_doublecross" type1="C_doublecross" type2="C_doublecross">  <!-- C-C (alkane table) -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.603189"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_terminal_C_alc_CH2" type1="C_terminal" type2="C_alc_CH2">  <!-- C_terminal-C_alc_CH2 -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.525827"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_terminal_C_alc_CH" type1="C_terminal" type2="C_alc_CH">  <!-- C_terminal-C_alc_CH -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.534200"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_internal_C_alc_CH2" type1="C_internal" type2="C_alc_CH2">  <!-- C_internal-C_alc_CH2 -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.534520"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_terminal_C_alc_C" type1="C_terminal" type2="C_alc_C">  <!-- C_terminal-C_alc_C -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.540785"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_internal_C_alc_CH" type1="C_internal" type2="C_alc_CH">  <!-- C_internal-C_alc_CH -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.542340"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_cross_C_alc_CH2" type1="C_cross" type2="C_alc_CH2">  <!-- C_cross-C_alc_CH2 -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.542703"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_internal_C_alc_C" type1="C_internal" type2="C_alc_C">  <!-- C_internal-C_alc_C -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.550873"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_doublecross_C_alc_CH2" type1="C_doublecross" type2="C_alc_CH2">  <!-- C_doublecross-C_alc_CH2 -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.552461"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_cross_C_alc_CH" type1="C_cross" type2="C_alc_CH">  <!-- C_cross-C_alc_CH -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.555495"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_cross_C_alc_C" type1="C_cross" type2="C_alc_C">  <!-- C_cross-C_alc_C -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.568943"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_doublecross_C_alc_CH" type1="C_doublecross" type2="C_alc_CH">  <!-- C_doublecross-C_alc_CH -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.569053"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_doublecross_C_alc_C" type1="C_doublecross" type2="C_alc_C">  <!-- C_doublecross-C_alc_C -->
+      <Parameters>
+        <Parameter name="k" value="457.925820"/>
+        <Parameter name="r_eq" value="1.589546"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_alc_C_O_alc" type1="C_alc_C" type2="O_alc">  <!-- C_alc_C-O_alc -->
+      <Parameters>
+        <Parameter name="k" value="394.308606"/>
+        <Parameter name="r_eq" value="1.422219"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_alc_CH_O_alc" type1="C_alc_CH" type2="O_alc">  <!-- C_alc_CH-O_alc -->
+      <Parameters>
+        <Parameter name="k" value="394.308606"/>
+        <Parameter name="r_eq" value="1.425446"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_alc_CH2_O_alc" type1="C_alc_CH2" type2="O_alc">  <!-- C_alc_CH2-O_alc -->
+      <Parameters>
+        <Parameter name="k" value="394.308606"/>
+        <Parameter name="r_eq" value="1.428105"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_methanol_O_alc" type1="C_methanol" type2="O_alc">  <!-- C_methanol-O_alc -->
+      <Parameters>
+        <Parameter name="k" value="394.308606"/>
+        <Parameter name="r_eq" value="1.429554"/>
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_C_H" class1="C" class2="H">
+      <Parameters>
+        <Parameter name="k" value="680.766445" />
+        <Parameter name="r_eq" value="1.092446" />
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_CO_HCO" class1="CO" class2="HCO">
+      <Parameters>
+        <Parameter name="k" value="680.766445" />
+        <Parameter name="r_eq" value="1.092446" />
+      </Parameters>
+    </BondType>
+    <BondType name="BondType_Harmonic_HO_OH" class1="HO" class2="OH">
+      <Parameters>
+        <Parameter name="k" value="1141.303841" />
+        <Parameter name="r_eq" value="0.971163" />
+      </Parameters>
+    </BondType>
+  </BondTypes>
+  <AngleTypes expression="k/2 * (theta - theta_eq)**2">
+    <ParametersUnitDef parameter="theta_eq" unit="degree" />
+    <ParametersUnitDef parameter="k" unit="kcal/mol/radian**2" />
+    <AngleType name="AngleType_Harmonic_C_C_C" class1="C" class2="C" class3="C">
+      <Parameters>
+        <Parameter name="k" value="99.692152" />
+        <Parameter name="theta_eq" value="109.650556" />
+      </Parameters>
+    </AngleType>
+    <AngleType name="AngleType_Harmonic_C_C_H" class1="C" class2="C" class3="H">
+      <Parameters>
+        <Parameter name="k" value="99.692152" />
+        <Parameter name="theta_eq" value="109.650556" />
+      </Parameters>
+    </AngleType>
+    <AngleType name="AngleType_Harmonic_H_C_H" class1="H" class2="C" class3="H">
+      <Parameters>
+        <Parameter name="k" value="39.431910" />
+        <Parameter name="theta_eq" value="108.005001" />
+      </Parameters>
+    </AngleType>
+    <AngleType name="AngleType_Harmonic_C_C_CO" class1="C" class2="C" class3="CO">
+      <Parameters>
+        <Parameter name="k" value="99.692152" />
+        <Parameter name="theta_eq" value="109.650556" />
+      </Parameters>
+    </AngleType>
+    <AngleType name="AngleType_Harmonic_C_CO_C" class1="C" class2="CO" class3="C">
+      <Parameters>
+        <Parameter name="k" value="99.692152" />
+        <Parameter name="theta_eq" value="109.650556" />
+      </Parameters>
+    </AngleType>
+    <AngleType name="AngleType_Harmonic_C_CO_HCO" class1="C" class2="CO" class3="HCO">
+      <Parameters>
+        <Parameter name="k" value="99.692152" />
+        <Parameter name="theta_eq" value="109.650556" />
+      </Parameters>
+    </AngleType>
+    <AngleType name="AngleType_Harmonic_C_CO_OH" class1="C" class2="CO" class3="OH">
+      <Parameters>
+        <Parameter name="k" value="99.692152" />
+        <Parameter name="theta_eq" value="109.650556" />
+      </Parameters>
+    </AngleType>
+    <AngleType name="AngleType_Harmonic_CO_C_H" class1="CO" class2="C" class3="H">
+      <Parameters>
+        <Parameter name="k" value="99.692152" />
+        <Parameter name="theta_eq" value="109.650556" />
+      </Parameters>
+    </AngleType>
+    <AngleType name="AngleType_Harmonic_CO_OH_HO" class1="CO" class2="OH" class3="HO">
+      <Parameters>
+        <Parameter name="k" value="208.332370" />
+        <Parameter name="theta_eq" value="108.677613" />
+      </Parameters>
+    </AngleType>
+    <AngleType name="AngleType_Harmonic_HCO_CO_HCO" class1="HCO" class2="CO" class3="HCO">
+      <Parameters>
+        <Parameter name="k" value="39.431910" />
+        <Parameter name="theta_eq" value="108.005001" />
+      </Parameters>
+    </AngleType>
+    <AngleType name="AngleType_Harmonic_HCO_CO_OH" class1="HCO" class2="CO" class3="OH">
+      <Parameters>
+        <Parameter name="k" value="99.692152" />
+        <Parameter name="theta_eq" value="109.650556" />
+      </Parameters>
+    </AngleType>
+  </AngleTypes>
+  <DihedralTypes expression="k * (1 + cos(n * phi - phi_eq))">
+    <ParametersUnitDef parameter="k" unit="kcal/mol" />
+    <ParametersUnitDef parameter="n" unit="dimensionless" />
+    <ParametersUnitDef parameter="phi_eq" unit="degree" />
+    <DihedralType name="DihedralType_Periodic_Proper_C_C_C_C" class1="C" class2="C" class3="C" class4="C">
+      <Parameters>
+        <Parameter name="n">
+          <Value>1</Value>
+          <Value>2</Value>
+          <Value>3</Value>
+        </Parameter>
+        <Parameter name="k">
+          <Value>0.591246</Value>
+          <Value>0.122905</Value>
+          <Value>0.311013</Value>
+        </Parameter>
+        <Parameter name="phi_eq">
+          <Value>180</Value>
+          <Value>180</Value>
+          <Value>0</Value>
+        </Parameter>
+      </Parameters>
+    </DihedralType>
+    <DihedralType name="DihedralType_Periodic_Proper_C_C_C_H" class1="C" class2="C" class3="C" class4="H">
+      <Parameters>
+        <Parameter name="n">
+          <Value>3</Value>
+        </Parameter>
+        <Parameter name="k">
+          <Value>0.132642</Value>
+        </Parameter>
+        <Parameter name="phi_eq">
+          <Value>0</Value>
+        </Parameter>
+      </Parameters>
+    </DihedralType>
+    <DihedralType name="DihedralType_Periodic_Proper_H_C_C_H" class1="H" class2="C" class3="C" class4="H">
+      <Parameters>
+        <Parameter name="n">
+          <Value>3</Value>
+        </Parameter>
+        <Parameter name="k">
+          <Value>0.239209</Value>
+        </Parameter>
+        <Parameter name="phi_eq">
+          <Value>0</Value>
+        </Parameter>
+      </Parameters>
+    </DihedralType>
+    <DihedralType name="DihedralType_Periodic_Proper_C_C_C_CO" class1="C" class2="C" class3="C" class4="CO">
+      <Parameters>
+        <Parameter name="n">
+          <Value>1</Value>
+          <Value>2</Value>
+          <Value>3</Value>
+        </Parameter>
+        <Parameter name="k">
+          <Value>0.591246</Value>
+          <Value>0.122905</Value>
+          <Value>0.311013</Value>
+        </Parameter>
+        <Parameter name="phi_eq">
+          <Value>180</Value>
+          <Value>180</Value>
+          <Value>0</Value>
+        </Parameter>
+      </Parameters>
+    </DihedralType>
+    <DihedralType name="DihedralType_Periodic_Proper_C_C_CO_C" class1="C" class2="C" class3="CO" class4="C">
+      <Parameters>
+        <Parameter name="n">
+          <Value>1</Value>
+          <Value>2</Value>
+          <Value>3</Value>
+        </Parameter>
+        <Parameter name="k">
+          <Value>0.591246</Value>
+          <Value>0.122905</Value>
+          <Value>0.311013</Value>
+        </Parameter>
+        <Parameter name="phi_eq">
+          <Value>180</Value>
+          <Value>180</Value>
+          <Value>0</Value>
+        </Parameter>
+      </Parameters>
+    </DihedralType>
+    <DihedralType name="DihedralType_Periodic_Proper_C_C_CO_HCO" class1="C" class2="C" class3="CO" class4="HCO">
+      <Parameters>
+        <Parameter name="n">
+          <Value>3</Value>
+        </Parameter>
+        <Parameter name="k">
+          <Value>0.132642</Value>
+        </Parameter>
+        <Parameter name="phi_eq">
+          <Value>0</Value>
+        </Parameter>
+      </Parameters>
+    </DihedralType>
+    <DihedralType name="DihedralType_Periodic_Proper_C_C_CO_OH" class1="C" class2="C" class3="CO" class4="OH">
+      <Parameters>
+        <Parameter name="n">
+          <Value>3</Value>
+        </Parameter>
+        <Parameter name="k">
+          <Value>0.157399</Value>
+        </Parameter>
+        <Parameter name="phi_eq">
+          <Value>0</Value>
+        </Parameter>
+      </Parameters>
+    </DihedralType>
+    <DihedralType name="DihedralType_Periodic_Proper_C_CO_C_H" class1="C" class2="CO" class3="C" class4="H">
+      <Parameters>
+        <Parameter name="n">
+          <Value>3</Value>
+        </Parameter>
+        <Parameter name="k">
+          <Value>0.132642</Value>
+        </Parameter>
+        <Parameter name="phi_eq">
+          <Value>0</Value>
+        </Parameter>
+      </Parameters>
+    </DihedralType>
+    <DihedralType name="DihedralType_Periodic_Proper_C_CO_OH_HO" class1="C" class2="CO" class3="OH" class4="HO">
+      <Parameters>
+        <Parameter name="n">
+          <Value>1</Value>
+          <Value>3</Value>
+        </Parameter>
+        <Parameter name="k">
+          <Value>0.240511</Value>
+          <Value>0.401737</Value>
+        </Parameter>
+        <Parameter name="phi_eq">
+          <Value>0</Value>
+          <Value>0</Value>
+        </Parameter>
+      </Parameters>
+    </DihedralType>
+    <DihedralType name="DihedralType_Periodic_Proper_CO_C_C_H" class1="CO" class2="C" class3="C" class4="H">
+      <Parameters>
+        <Parameter name="n">
+          <Value>3</Value>
+        </Parameter>
+        <Parameter name="k">
+          <Value>0.132642</Value>
+        </Parameter>
+        <Parameter name="phi_eq">
+          <Value>0</Value>
+        </Parameter>
+      </Parameters>
+    </DihedralType>
+    <DihedralType name="DihedralType_Periodic_Proper_H_C_CO_HCO" class1="H" class2="C" class3="CO" class4="HCO">
+      <Parameters>
+        <Parameter name="n">
+          <Value>3</Value>
+        </Parameter>
+        <Parameter name="k">
+          <Value>0.239209</Value>
+        </Parameter>
+        <Parameter name="phi_eq">
+          <Value>0</Value>
+        </Parameter>
+      </Parameters>
+    </DihedralType>
+    <DihedralType name="DihedralType_Periodic_Proper_H_C_CO_OH" class1="H" class2="C" class3="CO" class4="OH">
+      <Parameters>
+        <Parameter name="n">
+          <Value>1</Value>
+          <Value>3</Value>
+        </Parameter>
+        <Parameter name="k">
+          <Value>0.434517</Value>
+          <Value>0.100719</Value>
+        </Parameter>
+        <Parameter name="phi_eq">
+          <Value>0</Value>
+          <Value>0</Value>
+        </Parameter>
+      </Parameters>
+    </DihedralType>
+    <DihedralType name="DihedralType_Periodic_Proper_HCO_CO_OH_HO" class1="HCO" class2="CO" class3="OH" class4="HO">
+      <Parameters>
+        <Parameter name="n">
+          <Value>3</Value>
+        </Parameter>
+        <Parameter name="k">
+          <Value>0.423652</Value>
+        </Parameter>
+        <Parameter name="phi_eq">
+          <Value>0</Value>
+        </Parameter>
+      </Parameters>
+    </DihedralType>
+  </DihedralTypes>
+</ForceField>
